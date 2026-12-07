@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.4.4 (12/7/26)
+* Changed: Requires PHP 8.1 or newer.
+* Changed: Updated the plugin updater to version 6.0.
+* Changed: The Settings link now comes before Deactivate on the Plugins screen.
+
 ## 1.4.3 (1/3/24)
 * Fixed: Partial text matches were being counted even though they didn't create links.
 
