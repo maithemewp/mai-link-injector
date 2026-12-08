@@ -1,0 +1,55 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Call to function is_null\(\) with object will always evaluate to false\.$#'
+			identifier: function.impossibleType
+			count: 1
+			path: classes/class-link-injector.php
+
+		-
+			message: '#^Method Mai_Link_Injector\:\:set_limit\(\) should return int but return statement is missing\.$#'
+			identifier: return.missing
+			count: 1
+			path: classes/class-link-injector.php
+
+		-
+			message: '#^Method Mai_Link_Injector\:\:set_limit_el\(\) should return int but return statement is missing\.$#'
+			identifier: return.missing
+			count: 1
+			path: classes/class-link-injector.php
+
+		-
+			message: '#^Method Mai_Link_Injector\:\:set_limit_max\(\) should return int but return statement is missing\.$#'
+			identifier: return.missing
+			count: 1
+			path: classes/class-link-injector.php
+
+		-
+			message: '#^Function acf_add_local_field_group not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: classes/class-settings.php
+
+		-
+			message: '#^Function acf_add_options_sub_page not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: classes/class-settings.php
+
+		-
+			message: '#^Function get_field not found\.$#'
+			identifier: function.notFound
+			count: 5
+			path: classes/class-settings.php
+
+		-
+			message: '#^Function update_field not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: classes/class-settings.php
+
+		-
+			message: '#^Static property Mai_Link_Injector_Plugin\:\:\$instance \(Mai_Link_Injector_Plugin\) in isset\(\) is not nullable\.$#'
+			identifier: isset.property
+			count: 1
+			path: mai-link-injector.php
