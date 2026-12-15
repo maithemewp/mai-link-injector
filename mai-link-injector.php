@@ -6,6 +6,7 @@
  * Description:     A programmatic plugin to automatically link keywords to any url.
  * Version:         1.4.5
  * Requires PHP:    8.1
+ * Tested up to:    7.2
  *
  * Author:          BizBudding
  * Author URI:      https://bizbudding.com
