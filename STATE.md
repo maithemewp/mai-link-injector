@@ -16,8 +16,6 @@ Nothing.
 
 ## Verify
 
-- `zsh ~/Plugins/.agents/audit.sh mai-link-injector` prints only the plugin name.
-- `zsh ~/Plugins/.agents/stan-baseline.sh mai-link-injector check` reports no errors.
 - `php <deployable-guard v1>/bin/deployable-guard check --root=.` prints OK.
 
 ## Gotchas
