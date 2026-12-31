@@ -4,7 +4,7 @@
  * Plugin Name:     Mai Link Injector
  * Plugin URI:      https://bizbudding.com/
  * Description:     A programmatic plugin to automatically link keywords to any url.
- * Version:         1.4.5
+ * Version:         1.4.6
  * Requires PHP:    8.1
  * Tested up to:    7.2
  *
