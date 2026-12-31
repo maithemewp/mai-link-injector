@@ -4,8 +4,9 @@
  * Plugin Name:     Mai Link Injector
  * Plugin URI:      https://bizbudding.com/
  * Description:     A programmatic plugin to automatically link keywords to any url.
- * Version:         1.4.5
+ * Version:         1.4.6
  * Requires PHP:    8.1
+ * Tested up to:    7.2
  *
  * Author:          BizBudding
  * Author URI:      https://bizbudding.com
@@ -16,6 +17,16 @@ if ( ! defined( 'ABSPATH' ) ) exit;
 
 // Must be at the top of the file.
 use YahnisElsts\PluginUpdateChecker\v6\PucFactory;
+
+if (
+	is_readable( __DIR__ . '/php-guard.php' )
+	&& ! ( require __DIR__ . '/php-guard.php' )(
+		'8.1',
+		'Mai Link Injector'
+	)
+) {
+	return;
+}
 
 /**
  * Main Mai_Link_Injector_Plugin Class.
